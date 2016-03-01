@@ -1,0 +1,93 @@
+# How to contribute to PyDSA
+
+Contents
+
+* [Create your environment](#create-your-environment)
+* [Install git](#install-git)
+* [Install other software](#install-other-software)
+* [Fork and clone PyDSA](#fork-and-clone-pydsa)
+* [Basic git settings](#basic-git-settings)
+* [How to send a Pull Request](#how-to-send-a-pull-request)
+
+
+### Create your environment
+
+Creating of environment is once-only.
+
+#### Install git
+
+To install `git` in Linux-like systems you can do it via your native package management system: ::
+
+```
+$ yum install git
+```
+
+or
+
+```
+$ sudo apt-get install git
+```
+
+In Windows systems, first of all, install Python from:
+
+http://python.org/download/
+
+After Downloading the "Python 3.5 Windows installer" and running it, do not forget to add Python to the $PATH environment.
+
+On Windows and Mac OS X, the easiest way to get git is to download GitHub's software, which will install git, and also provide a nice GUI (this tutorial will be based on the command line interface). Note, you may need to go into
+the GitHub preferences and choose the "Install Command Line Tools" option to get git installed into the terminal.
+
+If you do decide to use the GitHub GUI, you should make sure that any "sync does rebase" option is disabled in the settings.
+
+#### Install other software
+
+PyDSA requires py.test for testing. You can install py.test from `pip`.
+
+```
+pip install -U pytest # or
+```
+
+```
+easy_install -U pytest
+```
+
+#### Fork and clone PyDSA
+
+1. To Fork the PyDSA repository into your github account, simply go to https://github.com/pydsa/pydsa and click on the Fork button on the top right corner of the page.
+
+2. To clone your repository into your computer locally:
+
+```
+git clone https://github.com/YOUR_USERNAME/pydsa.git
+```
+
+#### Basic git settings
+
+Git tracks who makes each commit by checking the user’s name and email. In addition, we use this info to associate your commits with your GitHub account.
+
+To set these, enter the code below, replacing the name and email with your own (`--global` is optional).::
+
+```
+$ git config --global user.name "Firstname Lastname"
+$ git config --global user.email "your_email@youremail.com"
+```
+
+The name should be your actual name, not your GitHub username.
+
+## How to send a Pull Request
+
+There are a few ways to create and send a patch.
+
+The best way is to send a GitHub pull request against the `pydsa/pydsa`_ repository. We'll review it and push it in.
+The GitHub pull request is the preferred method, because it makes it easy for us to review and push the code in.
+
+The basic work-flow for sending a PR is a follows:
+
+1. Create your environment, if it was not created earlier.
+2. Create a new branch.
+3. Modify code and/or create tests of it.
+4. Be sure that all tests of PyDSA pass, To check run (`py.test`)
+5. Only then commit changes.
+6. Create a Pull Request from GitHub.
+
+If you have any questions you can ask them on the [Gitter Channel](https://gitter.im/pydsa/pydsa)
