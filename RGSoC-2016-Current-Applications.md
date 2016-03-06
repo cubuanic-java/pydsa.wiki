@@ -8,5 +8,5 @@
 
 
 **Team #1**
-Member 1: Ishita Verma | ishitaverma
+Member 1: Ishita Verma | ishitaverma   
 Member 2: Nitika Saran | nitikasaran68
