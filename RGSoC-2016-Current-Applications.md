@@ -10,8 +10,9 @@ All the teams applying for RGSoC with PyDSA please mention their team here:
 ## Teams
 
 **Team #1**  
-Member 1: Ishita Verma | ishitaverma   
-Member 2: Nitika Saran | nitikasaran68
+Member 1: Ishita Verma | ishitaverma(https://github.com/ishitaverma)  
+
+Member 2: Nitika Saran | nitikasaran68(https://github.com/nitikasaran68)
      
       
 **Team #2**    
