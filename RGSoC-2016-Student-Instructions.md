@@ -2,7 +2,7 @@ These are the steps to follow for applying to RGSoC with PyDSA:
 
 1. Join the Communication channels
 
-  * [PyDSA mailing list](groups.google.com/forum/#!forum/pydsa) and introduce yourself. Not only do we get to know you, but you can use the mailing list to get feedback on project ideas and get help as you start working with the code base. Keep in mind that the more specific and clear your questions are on the mailing list the more likely you are to get a good answer.
+  * [PyDSA mailing list](https://groups.google.com/forum/#!forum/pydsa) and introduce yourself. Not only do we get to know you, but you can use the mailing list to get feedback on project ideas and get help as you start working with the code base. Keep in mind that the more specific and clear your questions are on the mailing list the more likely you are to get a good answer.
 
   * [PyDSA Gitter Channel](https://gitter.im/pydsa/pydsa)
 
