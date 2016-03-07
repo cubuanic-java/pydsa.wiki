@@ -7,6 +7,11 @@ We encourage everyone to participate in this wiki. To edit it, you need to
 create an account on Github (top right corner). Feel free to
 play/test something in the [[Sandbox]].
 
+**Student applying to RGSoC please have a look at these:**
+
+* [[Contributing to PyDSA]]
+* [[Project Ideas|https://github.com/pydsa/pydsa/wiki/Project-Ideas]]
+
 Links
 =====
 
@@ -14,6 +19,7 @@ Links
 [[Mailing list|http://groups.google.com/group/pydsa]] |
 [[Documentation|http://pydsa.readthedocs.org/en/latest/]] |
 [[Issues tracker|https://github.com/pydsa/pydsa/issues]] |
+[[Project Ideas|https://github.com/pydsa/pydsa/wiki/Project-Ideas]]
 
 
 What is PyDSA?
@@ -38,4 +44,3 @@ Development
 * [[Contributing to PyDSA]] -- how to get started as a contributor
 * [[Writing Tests in PyDSA]] -- how to write tests in PyDSA
 * [[Contributors|https://github.com/pydsa/pydsa/blob/master/AUTHORS]] -- list of all contributors.
-
