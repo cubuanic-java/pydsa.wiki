@@ -7,10 +7,14 @@ We encourage everyone to participate in this wiki. To edit it, you need to
 create an account on Github (top right corner). Feel free to
 play/test something in the [[Sandbox]].
 
-**Student applying to RGSoC please have a look at these:**
+**Student applying to RGSoC 2016 please have a look at these:**
 
+* [[RGSoC 2016 Student Instructions]]
 * [[Contributing to PyDSA]]
 * [[Project Ideas|https://github.com/pydsa/pydsa/wiki/Project-Ideas]]
+
+Add your Team here:
+* [[RGSoC 2016 Current Applications]]
 
 Links
 =====
