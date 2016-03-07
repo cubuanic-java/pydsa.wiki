@@ -37,7 +37,7 @@ The projects aims to serve as an educational tool for the beginners learning Dat
 Documentation
 ============
 
-The main PyDSA documentation is maintained at [[pydsa.readthedocs.org]].
+The main PyDSA documentation is maintained at [[https://pydsa.readthedocs.org]].
 
 The issue tracker is located at [[https://github.com/pydsa/pydsa/issues]].
 
