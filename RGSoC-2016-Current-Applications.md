@@ -16,4 +16,8 @@ Member 2: Nitika Saran | _[nitikasaran68](https://github.com/nitikasaran68)_
       
 **Team #2**    
 Team Member 1: Mansi Goel | _[mansigoel](https://github.com/mansigoel)_     
-Team Member 2: Sahar Siddiqui | _[sahar2012](https://github.com/sahar2012)_    
+Team Member 2: Sahar Siddiqui | _[sahar2012](https://github.com/sahar2012)_   
+
+**Team #3**  
+Member 1: Nitika Agarwal | _[NitikaAgarwal](https://github.com/NitikaAgarwal)_   
+Member 2: Simran Sethi | 
