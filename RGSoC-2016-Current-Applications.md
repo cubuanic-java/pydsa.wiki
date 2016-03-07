@@ -14,7 +14,7 @@ Member 1: Ishita Verma | _[ishitaverma](https://github.com/ishitaverma)_
 Member 2: Nitika Saran | _[nitikasaran68](https://github.com/nitikasaran68)_ 
      
       
-**Team #2**    
+**Team #2 : Fedex++**    
 Team Member 1: Mansi Goel | _[mansigoel](https://github.com/mansigoel)_     
 Team Member 2: Sahar Siddiqui | _[sahar2012](https://github.com/sahar2012)_   
 
