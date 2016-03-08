@@ -20,4 +20,5 @@ Team Member 2: Sahar Siddiqui | _[sahar2012](https://github.com/sahar2012)_
 
 **Team #3**  
 Member 1: Nitika Agarwal | _[NitikaAgarwal](https://github.com/NitikaAgarwal)_   
-Member 2: Simran Sethi | 
+Member 2: Simran Sethi | _[agentsimran](https://github.com/agentsimran)_
+
