@@ -1,3 +1,4 @@
+# Writing Tests
 ## Correct way of writing tests in PyDSA
 
 ```python
@@ -16,7 +17,7 @@ def foo_func():
 self.assertEqual(self.test_list.head.return_data() == "b")
 ```
 
-## Running Tests
+# Running Tests
 
 PyDSA requires py.test for testing. You can install py.test from pip.
 
