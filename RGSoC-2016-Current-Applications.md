@@ -26,3 +26,7 @@ Member 2: Simran Sethi | _[agentsimran](https://github.com/agentsimran)_
 **Team #4: Hicode**                                                                                                
 Member 1: Neha Yadav | _[iamneha](https://github.com/iamneha)_                                                                 
 Member 2: Rakhi Sharma | _[Rakhisharma](https://github.com/Rakhisharma)_
+
+**Team #2 : l1ghtsab3r** 
+Team Member 1: Soumya Sharma | _[soummyaah](https://github.com/soummyaah)_     
+Team Member 2: Srishti Sengupta | _[SrishtiSengupta](https://github.com/SrishtiSengupta)_   
