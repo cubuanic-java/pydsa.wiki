@@ -36,3 +36,8 @@ Member 2: Srishti Sengupta | _[SrishtiSengupta](https://github.com/SrishtiSengup
 **Team #6 : coders4ever**      
 Member 1: Rehas Sachdeva | _[rehassachdeva](https://github.com/rehassachdeva)_     
 Member 2: Sahithi R V | _[sahithi-rv](https://github.com/sahithi-rv)_   
+
+
+**Team #7 : Ada Lovelace**      
+Member 1: Saloni Dalal | _[nonihd-codes](https://github.com/nonihd-codes)_     
+Member 2: Birva Patel | _[tangled2096](https://github.com/tangled2096)_  
