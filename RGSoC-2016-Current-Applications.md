@@ -35,7 +35,7 @@ Member 2: Srishti Sengupta | _[SrishtiSengupta](https://github.com/SrishtiSengup
 
 **Team #6 : coders4ever**      
 Member 1: Rehas Sachdeva | _[rehassachdeva](https://github.com/rehassachdeva)_     
-Member 2: Sahithi R V | _[sahithi-rv](https://github.com/sahithi-rv)_   
+Member 2: Prachi Agrawal | _[prachiagrawal269](https://github.com/prachiagrawal269)_   
 
 
 **Team #7 : Ada Lovelace**      
