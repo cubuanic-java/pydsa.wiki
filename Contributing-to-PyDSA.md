@@ -83,27 +83,31 @@ The GitHub pull request is the preferred method, because it makes it easy for us
 
 The basic work-flow for sending a PR is a follows:
 
-1. Create your environment, if it was not created earlier. Initialise your git repository if it was not done already.
-2. Create a new branch. The new branch can be created by the command-
-```
+* Create your environment, if it was not created earlier. Initialise your git repository if it was not done already.
+
+* Create a new branch. The new branch can be created by the command-
+````
      $ git checkout -b my-feature
-```
+````
 and start making changes to the code. Never work in the master branch!
-3. Work on your code on the computer. Be sure to add tests for the code you write.
-4. Be sure that all tests of PyDSA pass, To check run (`py.test`)
-5.After you are done,you have to add your changes to git.Do:
+
+* Work on your code on the computer. Be sure to add tests for the code you write.
+
+* Be sure that all tests of PyDSA pass, To check run (`py.test`)
+
+* After you are done,you have to add your changes to git.Do:
 ```
 $ git add modified_files
 ```
 Make sure to check if your files are added to Git using ```git status``.
 
-6. Now add a commit message for your code changes.To commit, use the command-
+* Now add a commit message for your code changes.To commit, use the command-
 ```
 $ git commit 
 ```
 Write an appropriate commit message for the code changes which reflects the code changes you made in the Pull Request.
 
-6. Create a Pull Request from GitHub by clicking on the Green Make a Pull Request Button. Make sure to add a reference link to the issue which is being fixed and a small gist on the code changes which are made in the Pull Request in the message box before sending the Pull Request like-
+* Create a Pull Request from GitHub by clicking on the Green Make a Pull Request Button. Make sure to add a reference link to the issue which is being fixed and a small gist on the code changes which are made in the Pull Request in the message box before sending the Pull Request like-
 
 ```
 Added code and tests for Geometry. Fixes #12
