@@ -96,11 +96,13 @@ and start making changes to the code. Never work in the master branch!
 $ git add modified_files
 ```
 Make sure to check if your files are added to Git using ```git status``.
-6. Only then commit changes.To commit, use the command-
+
+6. Now add a commit message for your code changes.To commit, use the command-
 ```
 $ git commit 
 ```
 Write an appropriate commit message for the code changes which reflects the code changes you made in the Pull Request.
+
 6. Create a Pull Request from GitHub by clicking on the Green Make a Pull Request Button. Make sure to add a reference link to the issue which is being fixed and a small gist on the code changes which are made in the Pull Request in the message box before sending the Pull Request like-
 
 ```
