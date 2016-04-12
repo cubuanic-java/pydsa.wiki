@@ -41,3 +41,7 @@ Member 2: Prachi Agrawal | _[prachiagrawal269](https://github.com/prachiagrawal2
 **Team #7 : Ada Lovelace**      
 Member 1: Saloni Dalal | _[nonihd-codes](https://github.com/nonihd-codes)_     
 Member 2: Birva Patel | _[tangled2096](https://github.com/tangled2096)_  
+
+**Team #8 : Kodak**      
+Member 1: Deepti Agrawal| _[deept-agl](https://github.com/deept-agl)_     
+Member 2: Kanika Rungta| _[kanikarungta](https://github.com/kanikarungta)_  
