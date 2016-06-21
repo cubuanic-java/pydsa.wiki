@@ -4,7 +4,7 @@ Minutes of meeting
 1. First meeting to discuss the agenda for the RGSoC project  
 2. Will be working parallelly on 2 portions :  
   * Completing PyDSA library for the first release around Mid-July. Corresponding code will be pushed to the existing PyDSA repo.  
-  * Brainstorming and developing an initial web framework for the Algorithm Visualisation part. The visualisations are supposed to use the algorithm written in Python which will be ultimately obtained from the PyDSA library.  
+  * Brainstorming and developing an initial web framework for the Algorithm Visualisation part. The visualisations are supposed to use the algorithm written in Python which will be ultimately obtained from the PyDSA library.
 3. Tools decided upon currently -  
   * Web Framework - Django  
   * For Visualisation - D3.js
