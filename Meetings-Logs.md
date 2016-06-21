@@ -1,11 +1,14 @@
 **Meeting 1, Date: 21st June 2016**     
 Participants: Amit Kumar, Mansi Goel, Sahar Siddiqui, Sanyam Khurana   
 Minutes of meeting   
-1. First meeting to discuss the agenda for the RGSoC project.  
-2. Will be working parallelly on 2 portions :-  
-  * Completing PyDSA library for the first release around Mid-July. Corresponding code will be pushed to the existing PyDSA repo.  
-  * Brainstorming and developing an initial web framework.  
-3. Tools decided upon currently-  
+
+1. First meeting to discuss the agenda for the RGSoC project.
+2. Will be working parallelly on 2 portions :
+
+  * Completing PyDSA library for the first release around Mid-July. Corresponding code will be pushed to the existing PyDSA repo.
+  * Brainstorming and developing an initial web framework.
+
+3. Tools decided upon currently-
   * Web Framework - Django
   * For Visualization - D3.js
   * Ajax queries to connect the python algorithm at the backend with the visualization.
