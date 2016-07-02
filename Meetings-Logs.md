@@ -3,10 +3,10 @@ Participants: Amit Kumar, Ankit Sultana, Anuvrat Parashar, Mansi Goel, Dr. Rahul
 Minutes of Meeting :  
   
 1. Introduction of all mentors,coaches,students and supervisor.
-2. Discussed about the Issue 80: https://github.com/pydsa/pydsa/issues/80 and the reason for probable failure of Py.test. We got to know an alternate way of doing this by using - $pip install .
-rather than 
-$python setup.py install
-as the latter uses a deprecated version which creates issues in the dependencies.
+2. Discussed about the Issue 80: https://github.com/pydsa/pydsa/issues/80 and the reason for probable failure of Py.test. We got to know an alternate way of doing this by using -   
+**$pip install . **rather than  
+**$python setup.py install**  
+as the latter uses a deprecated version which creates issues in the dependencies.[Created an issue #107 to resolve this]  
 3. Discussed about RGSoC requirements-
   * Bi-weekly call of Supervisor and Students
   * Monthly call of Students, mentors, coaches and Supervisor
