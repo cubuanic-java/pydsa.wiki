@@ -46,5 +46,5 @@ Development
 ===========
 
 * [[Contributing to PyDSA]] -- how to get started as a contributor
-* [[Writing Tests in PyDSA]] -- how to write tests in PyDSA
+* [[Writing and Running Tests in PyDSA]] -- how to write tests in PyDSA
 * [[Contributors|https://github.com/pydsa/pydsa/blob/master/AUTHORS]] -- list of all contributors.
